@@ -1,0 +1,1 @@
+{"version":3,"file":"api.js","sources":["requet/api.js"],"sourcesContent":["export default {\r\n  // trang-chu\r\n  trangChuInterface: {\r\n\t// page all data\r\n    allData: '/api/v1/index'\r\n  }\r\n}\r\n"],"names":[],"mappings":";AAAA,MAAe,MAAA;AAAA;AAAA,EAEb,mBAAmB;AAAA;AAAA,IAEjB,SAAS;AAAA,EACV;AACH;;"}

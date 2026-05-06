@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/Trang-Chu/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "index",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {
+    "animation-left-or-right": "/components/animation-left-or-right"
+  }
+}

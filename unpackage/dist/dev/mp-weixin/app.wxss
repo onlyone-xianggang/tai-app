@@ -1,0 +1,252 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* uview-plus 主题变量（需要先安装 uview-plus 插件） */
+:root {
+  --up-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --u-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --up-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --u-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --up-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --u-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --up-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --u-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --up-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --u-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --up-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --u-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --up-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --u-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --up-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --u-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --up-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --u-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --up-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --u-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --up-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --u-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --up-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --u-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --up-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --u-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --up-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --u-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --up-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --u-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --up-light-success: var(--up-success, var(--u-success, #5ac725));
+  --u-light-success: var(--up-success, var(--u-success, #5ac725));
+  --up-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --u-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --up-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --u-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --up-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --u-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --up-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --u-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --up-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --u-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --up-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --u-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --up-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --u-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --up-light-info: var(--up-info, var(--u-info, #909399));
+  --u-light-info: var(--up-info, var(--u-info, #909399));
+  --up-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --u-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --up-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --u-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --up-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+  --u-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+}
+page {
+  --up-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --u-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --up-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --u-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --up-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --u-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --up-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --u-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --up-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --u-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --up-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --u-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --up-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --u-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --up-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --u-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --up-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --u-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --up-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --u-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --up-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --u-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --up-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --u-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --up-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --u-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --up-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --u-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --up-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --u-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --up-light-success: var(--up-success, var(--u-success, #5ac725));
+  --u-light-success: var(--up-success, var(--u-success, #5ac725));
+  --up-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --u-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --up-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --u-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --up-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --u-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --up-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --u-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --up-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --u-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --up-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --u-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --up-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --u-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --up-light-info: var(--up-info, var(--u-info, #909399));
+  --u-light-info: var(--up-info, var(--u-info, #909399));
+  --up-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --u-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --up-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --u-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --up-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+  --u-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+}
+body {
+  --up-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --u-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --up-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --u-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --up-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --u-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --up-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --u-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --up-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --u-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --up-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --u-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --up-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --u-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --up-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --u-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --up-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --u-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --up-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --u-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --up-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --u-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --up-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --u-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --up-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --u-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --up-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --u-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --up-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --u-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --up-light-success: var(--up-success, var(--u-success, #5ac725));
+  --u-light-success: var(--up-success, var(--u-success, #5ac725));
+  --up-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --u-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --up-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --u-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --up-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --u-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --up-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --u-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --up-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --u-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --up-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --u-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --up-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --u-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --up-light-info: var(--up-info, var(--u-info, #909399));
+  --u-light-info: var(--up-info, var(--u-info, #909399));
+  --up-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --u-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --up-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --u-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --up-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+  --u-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+}
+[data-up-theme=light] {
+  --up-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --u-light-main-color: var(--up-main-color, var(--u-main-color, #303133));
+  --up-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --u-light-content-color: var(--up-content-color, var(--u-content-color, #606266));
+  --up-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --u-light-tips-color: var(--up-tips-color, var(--u-tips-color, #909193));
+  --up-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --u-light-light-color: var(--up-light-color, var(--u-light-color, #c0c4cc));
+  --up-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --u-light-border-color: var(--up-border-color, var(--u-border-color, #dadbde));
+  --up-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --u-light-bg-color: var(--up-bg-color, var(--u-bg-color, #f3f4f6));
+  --up-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --u-light-disabled-color: var(--up-disabled-color, var(--u-disabled-color, #c8c9cc));
+  --up-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --u-light-primary: var(--up-primary, var(--u-primary, #3c9cff));
+  --up-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --u-light-primary-dark: var(--up-primary-dark, var(--u-primary-dark, #398ade));
+  --up-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --u-light-primary-disabled: var(--up-primary-disabled, var(--u-primary-disabled, #9acafc));
+  --up-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --u-light-primary-light: var(--up-primary-light, var(--u-primary-light, #ecf5ff));
+  --up-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --u-light-warning: var(--up-warning, var(--u-warning, #f9ae3d));
+  --up-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --u-light-warning-dark: var(--up-warning-dark, var(--u-warning-dark, #f1a532));
+  --up-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --u-light-warning-disabled: var(--up-warning-disabled, var(--u-warning-disabled, #f9d39b));
+  --up-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --u-light-warning-light: var(--up-warning-light, var(--u-warning-light, #fdf6ec));
+  --up-light-success: var(--up-success, var(--u-success, #5ac725));
+  --u-light-success: var(--up-success, var(--u-success, #5ac725));
+  --up-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --u-light-success-dark: var(--up-success-dark, var(--u-success-dark, #53c21d));
+  --up-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --u-light-success-disabled: var(--up-success-disabled, var(--u-success-disabled, #a9e08f));
+  --up-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --u-light-success-light: var(--up-success-light, var(--u-success-light, #f5fff0));
+  --up-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --u-light-error: var(--up-error, var(--u-error, #f56c6c));
+  --up-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --u-light-error-dark: var(--up-error-dark, var(--u-error-dark, #e45656));
+  --up-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --u-light-error-disabled: var(--up-error-disabled, var(--u-error-disabled, #f7b2b2));
+  --up-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --u-light-error-light: var(--up-error-light, var(--u-error-light, #fef0f0));
+  --up-light-info: var(--up-info, var(--u-info, #909399));
+  --u-light-info: var(--up-info, var(--u-info, #909399));
+  --up-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --u-light-info-dark: var(--up-info-dark, var(--u-info-dark, #767a82));
+  --up-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --u-light-info-disabled: var(--up-info-disabled, var(--u-info-disabled, #c4c6c9));
+  --up-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+  --u-light-info-light: var(--up-info-light, var(--u-info-light, #f4f4f5));
+}
+
+/*每个页面公共css */page{--status-bar-height:25px;--top-window-height:0px;--window-top:0px;--window-bottom:0px;--window-left:0px;--window-right:0px;--window-magin:0px}[data-c-h="true"]{display: none !important;}

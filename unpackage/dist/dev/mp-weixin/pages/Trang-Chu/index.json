@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "index",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-button": "../../node-modules/uview-plus/components/u-button/u-button",
+    "u-button": "../../uni_modules/uview-plus/components/u-button/u-button",
+    "up-icon": "../../node-modules/uview-plus/components/u-icon/u-icon",
+    "up-tag": "../../node-modules/uview-plus/components/u-tag/u-tag",
+    "swiper-vue": "../../components/swiper",
+    "marquee-vue": "../../components/marquee"
+  }
+}

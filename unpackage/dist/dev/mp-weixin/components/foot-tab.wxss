@@ -1,0 +1,47 @@
+
+.foot-tab.data-v-28d0eb2c{
+  width: 100%;
+  height: 123.072rpx;
+  box-shadow: 9.615rpx 9.615rpx 19.23rpx #ccc;
+  position: absolute;
+  box-sizing: border-box;
+  bottom: 0;
+  left: 0;
+}
+.tabBAC.data-v-28d0eb2c{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+.tab-list.data-v-28d0eb2c{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  border: 1.923px solid red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23.076rpx 23.845rpx;
+  box-sizing: border-box;
+}
+.tab-list-evrey-one.data-v-28d0eb2c{
+  flex: 1;
+  height: 83.842rpx;
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.tab-list-evrey-one-img.data-v-28d0eb2c{
+  width: 51.921rpx;
+  height: 51.921rpx;
+}
+.tab-list-evrey-one-text.data-v-28d0eb2c{
+  width: 100%;
+  height: 31.9218rpx;
+  font-size: 23.076rpx;
+  text-align: center;
+  /* border: 1px solid red; */
+  white-space: nowrap;
+}

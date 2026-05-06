@@ -1,0 +1,1 @@
+<view class="animation-left-or-right data-v-ab7dda2c"><common-heder class="data-v-ab7dda2c" u-i="ab7dda2c-0" bind:__l="__l"/><slot></slot><foot-tab class="data-v-ab7dda2c" bindclickTabData="{{a}}" u-i="ab7dda2c-1" bind:__l="__l"/></view>

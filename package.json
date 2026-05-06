@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "16": "^0.0.2",
+    "@uni-helper/uni-network": "^0.23.1",
+    "crypto-js": "^4.2.0",
+    "uview-plus": "^3.8.18",
+    "vue": "3.2"
+  },
+  "devDependencies": {
+    "sass": "^1.63.2",
+    "sass-loader": "^10.4.1"
+  }
+}

@@ -1,0 +1,354 @@
+#tai-app{
+  width: 100%;
+  height: 100vh;
+  border: 1px solid red;
+  box-sizing: border-box;
+}
+
+.trang-chu-head{
+  width: 100%;
+  height: 89.856rpx;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.trang-chu-head image{
+  width: 100%;
+  height: 100%;
+}
+
+.body{
+  width: 100%;
+  height: 100%;
+  padding-top: 89.856rpx;
+  height: auto;
+  overflow: hidden;
+  /* border: 1px solid red; */
+  box-sizing: border-box;
+  touch-action: none;
+}
+
+.body-y-auto{
+  width: 100%;
+  height: calc(100vh - 212.928rpx);
+  border: 1px solid blue;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.trang-chu-tablist{
+  width: 100%;
+  height: 90.16947rpx;
+  /* border: 1px solid red; */
+  box-sizing: border-box;
+  padding: 0 23.076rpx;
+
+}
+
+/* .trang-chu-tablist.sticky{
+  position: fixed;
+  top: 89.856rpx;
+  left: 0;
+  z-index: 2;
+  background: #fff;
+} */
+
+.tablist-placeholder{
+  width: 100%;
+  height: 90.16947rpx;
+}
+
+.trang-chu-tablist-left{
+  width: 285.52704rpx;
+  height: 100%;
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.trang-chu-tablist-right{
+  width: 315.48738rpx;
+  height: 100%;
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.befor-logging-in-style,
+.after-logging-in-style{
+  width: 100%;
+  height: 90.16947rpx;
+  /* border: 1px solid blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logging-in,
+.to-register{
+  width: 132.22548rpx;
+  height: 55.09395rpx;
+  border-radius: 5.5rpx;
+  font-size: 23.076rpx;
+  line-height: 55.09395rpx;
+  text-align: center;
+  border: 1px solid #FC8B00;
+  color: #FC8B00;
+}
+
+.to-register{
+  background: #FC8B00;
+  color: #fff;
+}
+
+.trang-chu-tablist-right-menu{
+  width: 100.16907rpx;
+  height: 100%;
+  /* border: 5px solid blue; */
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trang-chu-tablist-right-menu-icon{
+  width: 57.09387rpx;
+  height: 50.07492rpx;
+}
+
+.trang-chu-tablist-right-menu-text{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 23.076rpx;
+  width: 100%;
+  height: 32.07564rpx;
+  line-height: 32.07564rpx;
+  text-align: center;
+}
+
+.trang-chu-contents{
+  width: 100%;
+  height: auto;
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-around;
+}
+
+.left-menus{
+  width: 149.28249rpx;
+  height: calc(100vh - 123.072rpx - 89.856rpx);
+  /* border-right: 1px solid blue; */
+  margin-top: 57.69rpx;
+  overflow: hidden;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-left-menus::-webkit-scrollbar {
+  display: none;
+}
+
+.trang-chu-contents-data-list{
+  width: 556.03545rpx;
+  height: calc(100vh - 155.238rpx);
+  border-left: 1px solid deeppink;
+  overflow: hidden;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.trang-chu-contents-data-list::-webkit-scrollbar {
+  display: none;
+}
+
+.left-menus-evrey-one{
+  width: 146.26338rpx;
+  height: auto;
+  border: 1.92rpx solid #CACACA;
+  margin-bottom: 16.01859rpx;
+  border-radius: 10rpx;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 9.53808rpx;
+  box-sizing: border-box;
+  box-shadow: 3.946rpx 5.769rpx 0 #CACACA;
+  cursor: pointer;
+}
+
+.left-menus-list-text{
+  width: 100%;
+  height: 30.01803rpx;
+  font-size: 23.076rpx;
+  line-height: 30.01803rpx;
+  text-align: center;
+  color: #4D4B4BFF;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tat-ca-contents{
+  width: 536.01702rpx;
+  height: 71.65098rpx;
+  font-size: 23.076rpx;
+  border-bottom: 1.923rpx solid #E3E3E3;
+  color: #171616;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+}
+
+.tat-ca-tab-list{
+  flex: 1;
+  height: 100%;
+  /* border: 1px solid deeppink; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tat-ca-one{
+  width: 100%;
+  height: 100vh;
+  /* background-color: aqua; */
+}
+
+.tat-ca-tab-list-data{
+  width: 536.01702rpx;
+  /* height: calc(100vh - 300rpx); */
+  overflow-x: hidden;
+  /* overflow-y: auto; */
+  position: relative;
+}
+
+.tat-ca-data-scroll-wrapper{
+  width: 100%;
+  height: auto;
+}
+
+.tat-ca-data-track{
+  display: flex;
+  width: 100%;
+  height: auto;
+}
+
+.tat-ca-data-page{
+  width: 100%;
+  min-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: 20rpx 20rpx;
+  padding: 20rpx 0;
+  box-sizing: border-box;
+}
+
+.tat-ca-data-item{
+  width: 165.339rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20rpx;
+  position: relative;
+}
+
+.tat-ca-data-item-icon-wrapper{
+  width: 165.339rpx;
+  height: 165.339rpx;
+  position: relative;
+}
+
+.tat-ca-data-item-icon{
+  width: 165.339rpx;
+  height: 165.339rpx;
+  border-radius: 8rpx;
+}
+
+.tat-ca-data-item-text{
+  width: 165.339rpx;
+  height: 36.94083rpx;
+  line-height: 36.94083rpx;
+  font-size: 26.922rpx;
+  color: #666666;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tat-ca-data-item-like{
+  position: absolute;
+  top: 5rpx;
+  left: 5rpx;
+  width: 30rpx;
+  height: 30rpx;
+}
+
+.tat-ca-data-item-search{
+  position: absolute;
+  bottom: 5rpx;
+  left: 5rpx;
+  width: 30rpx;
+  height: 30rpx;
+}
+
+.tat-ca-data-pagination{
+  width: 100%;
+  height: 50rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* position: absolute;
+  bottom: 0;
+  left: 0; */
+  border: 1px solid blue;
+}
+
+.tat-ca-pagination-btn{
+  width: 50rpx;
+  height: 50rpx;
+  line-height: 50rpx;
+  text-align: center;
+  font-size: 36rpx;
+  color: #FC8B00;
+  cursor: pointer;
+}
+
+.tat-ca-pagination-btn.disabled{
+  color: #ccc;
+  pointer-events: none;
+}
+
+.tat-ca-pagination-info{
+  font-size: 24rpx;
+  color: #666;
+  margin: 0 20rpx;
+}
+
+.tat-ca-tab-list-text{
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-index-active{
+  height: 0;
+  border: 1.923rpx solid #FC8B00;
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 300ms;
+}
